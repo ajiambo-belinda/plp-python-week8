@@ -1,0 +1,21 @@
+Personal Mini-Toolkit Plan
+
+Toolkit Name: Student Utility Toolkit
+
+Tool 1: Age Checker
+Purpose:
+Checks whether a user is an adult or a child based on age.
+
+Tool 2: Countdown
+Purpose:
+Counts down from a number entered by the user and prints "Blast off!".
+
+Tool 3: Shopping List
+Purpose:
+Allows users to add items to a shopping list and view the list.
+
+Program Features:
+- Menu-driven interface
+- Loops until the user chooses to quit
+- Uses variables, conditionals, loops, and lists
+- Handles invalid menu choices
